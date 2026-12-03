@@ -1,0 +1,220 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Exterior · Back porch wall</title><style>
+:root{--bg:#f6f3ee;--card:#fff;--ink:#2b2a27;--muted:#6f6a61;--line:#e4ded3;--accent:#6b7a5e;--brass:#a67c2e;--yes:#4f7a4a;--no:#a34a3c;--maybe:#b08a2e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:16px 14px 120px}
+header h1{font:600 24px/1.2 Georgia,"Times New Roman",serif;margin:6px 0 4px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.basis{background:#efe9df;border-left:4px solid var(--brass);border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 10px}
+.basis b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--brass);margin-bottom:2px}
+label.lbl{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input[type=text],textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:70px;resize:vertical}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.card h2{font:600 20px/1.25 Georgia,serif;margin:0 0 4px}
+.why{color:var(--muted);font-size:14px;margin:0 0 10px}
+.pick{background:#f3efe4;border-radius:10px;padding:9px 11px;font-size:14px;margin:0 0 12px}
+.pick b{color:var(--brass)}
+.opt{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0}
+.opt.is-pick{border-color:var(--brass);box-shadow:0 0 0 1px var(--brass) inset}
+.opt img{display:block;width:100%;height:240px;object-fit:contain;background:#fff}
+.swatch{height:150px;display:flex;align-items:flex-end;padding:10px;font-size:13px;color:rgba(0,0,0,.6)}
+.ob{padding:10px 12px 12px}
+.badge{display:inline-block;background:var(--brass);color:#fff;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:3px 8px;margin-bottom:6px}
+.ot{font-weight:600;margin:0 0 4px}
+.price{font-size:14px;color:var(--ink);margin:0 0 4px}
+.note{font-size:13px;color:var(--muted);margin:0 0 8px}
+.ob a{color:var(--accent)}
+.vote{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.vote input{position:absolute;opacity:0;pointer-events:none}
+.vote label{display:flex;align-items:center;justify-content:center;min-height:48px;border:1.5px solid var(--line);border-radius:12px;font-weight:600;font-size:16px;background:#faf8f4;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+.vote input:checked+label.y{background:var(--yes);border-color:var(--yes);color:#fff}
+.vote input:checked+label.n{background:var(--no);border-color:var(--no);color:#fff}
+.vote input:checked+label.m{background:var(--maybe);border-color:var(--maybe);color:#fff}
+.vote input:focus-visible+label{outline:2px solid var(--accent);outline-offset:2px}
+.onote{margin-top:8px;min-height:44px;font-size:14px}
+.react{display:grid;grid-template-columns:1fr .8fr 1fr;gap:8px;margin-top:8px}
+.react input{position:absolute;opacity:0;pointer-events:none}
+.react label{display:flex;align-items:center;justify-content:center;min-height:52px;border:1.5px solid var(--line);border-radius:12px;font-weight:600;font-size:16px;background:#faf8f4;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;text-align:center;line-height:1.1}
+.react label.z{font-weight:500;color:var(--muted);font-size:14px}
+.react input:checked+label.l{background:var(--yes);border-color:var(--yes);color:#fff}
+.react input:checked+label.w{background:var(--no);border-color:var(--no);color:#fff}
+.react input:checked+label.z{background:#efe9df;border-color:#d8cfbf;color:var(--ink)}
+.react input:focus-visible+label{outline:2px solid var(--accent);outline-offset:2px}
+.lean{margin:12px 0 0;padding:10px 12px;background:#f3efe4;border-radius:12px}
+.lean .lt{font-weight:600;font-size:14px;margin:0 0 6px}
+.lean .chips{display:flex;flex-wrap:wrap;gap:8px}
+.lean .chips input{position:absolute;opacity:0;pointer-events:none}
+.lean .chips label{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:14px;cursor:pointer;-webkit-tap-highlight-color:transparent;max-width:100%}
+.lean .chips input:checked+label{background:var(--accent);border-color:var(--accent);color:#fff}
+.submitbar{position:fixed;left:0;right:0;bottom:0;background:rgba(246,243,238,.96);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.submitbar .in{max-width:560px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.count{font-size:13px;color:var(--muted);flex:1}
+button.submit{min-height:52px;padding:0 22px;border:0;border-radius:14px;background:var(--accent);color:#fff;font:600 17px/1 inherit;font-family:inherit}
+button.submit[disabled]{opacity:.6}
+.err{color:var(--no);font-size:14px;margin-top:6px;display:none}
+.done{display:none;background:#fff;border:2px solid var(--yes);border-radius:16px;padding:22px 16px;text-align:center;margin:20px 0}
+.done h2{font:600 22px Georgia,serif;margin:6px 0}
+.done .tick{font-size:44px;color:var(--yes)}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:24px}
+
+.pal{display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
+.pal .band{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;min-height:66px;padding:8px 10px;font-size:12px;line-height:1.25}
+.pal .band b{display:block;font-size:13px}
+.pal .band .role{font-size:11px;text-transform:uppercase;letter-spacing:.05em;opacity:.85}
+.pal .band .hx{white-space:nowrap;text-align:right}
+.dark{color:#fff}.light{color:rgba(0,0,0,.72)}
+.items{list-style:none;margin:6px 0 8px;padding:0;font-size:13px}
+.items li{border-top:1px dashed var(--line);padding:6px 0}
+.items li b{font-weight:600}
+.items .ip{color:var(--ink)}
+.tbl{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 8px}
+.tbl table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.3}
+.tbl th,.tbl td{border:1px solid var(--line);padding:5px 5px;vertical-align:top;text-align:left;word-break:normal;overflow-wrap:normal;hyphens:manual}
+.tbl th{background:#f3efe4;font-weight:600}
+.topnav{font-size:13px;margin:0 0 6px}.topnav a{color:var(--accent)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0}
+.q h3{font:600 17px/1.3 Georgia,serif;margin:0 0 4px}
+.q .help{color:var(--muted);font-size:13px;margin:0 0 8px}
+.sec{font:600 13px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brass);margin:26px 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px;background:#faf8f4;font-size:15px;cursor:pointer;-webkit-tap-highlight-color:transparent;max-width:100%}
+.chips input:checked+label{background:var(--accent);border-color:var(--accent);color:#fff}
+.chips input:focus-visible+label{outline:2px solid var(--accent);outline-offset:2px}
+.mrow{border-top:1px solid var(--line);padding:10px 0 4px}
+.mrow:first-of-type{border-top:0}
+.mrow .rl{font-weight:600;font-size:15px;margin:0 0 6px}
+.mrow .rd{font-size:13px;color:var(--muted);margin:0 0 8px}
+.qnote{margin-top:10px;min-height:44px;font-size:14px}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 8px}
+.thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#fff;display:block}
+.chipsw{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+.chipsw span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.chipsw i{display:inline-block;width:22px;height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.12)}
+.credit{font-size:11px;color:var(--muted);margin:0 0 6px}
+.inspo{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -2px 6px;padding:0 2px 4px}
+.inspo figure{flex:0 0 86%;margin:0;scroll-snap-align:start}
+.inspo figure:only-child{flex-basis:100%}
+.inspo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#eee;display:block}
+.inspo figcaption{font-size:11px;line-height:1.35;color:var(--muted);margin:4px 2px 0}
+.inspo .tag{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--brass);margin-right:4px}
+.inspo figcaption a{color:var(--muted);text-decoration:underline;display:inline-block;padding:4px 0}
+.swipe{font-size:11px;color:var(--muted);margin:0 0 4px}
+.ophotos{padding:10px 10px 0}
+.ophotos .inspo{margin:0 0 2px}
+.opt .ophotos img{height:auto;object-fit:cover}
+.idx a.card{display:block;text-decoration:none;color:inherit}
+.idx .num{display:inline-block;flex:none;width:30px;height:30px;border-radius:50%;background:var(--brass);color:#fff;font:700 15px/30px -apple-system,sans-serif;text-align:center;margin-right:10px}
+.idx h2{display:flex;align-items:center}
+.idx .go{color:var(--accent);font-weight:600;font-size:14px}
+
+.gal figure{margin:0;border-bottom:1px solid var(--line)}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#eee}
+.gal figcaption{font-size:12px;color:var(--muted);padding:4px 12px 6px}
+.price{font-weight:600}
+</style></head><body><div class="wrap">
+<p class="topnav"><a href="../">← All design steps</a></p><header><h1>Exterior · Back porch wall</h1><p class="sub">Full brick everywhere, with painted board and batten on the walls under the back porch only. These are taste signals only: nothing is locked or logged. For Kyle first; Bailey sees it after.</p>
+<div class="basis"><b>What this page is for</b>Tell the Interior Designer what you like and don't. Your reactions are taste signals that set the general direction. Nothing here is final, and the designer will come back with a refined plan.</div>
+<div class="basis"><b>Style basis</b>This is the full-brick house you approved: medium German schmear on every wall, the center front gable included. Gables the plans show as siding stay as they are. The only change is the wall under the back porch (the rear wall and its two short returns, below the porch ceiling), which gets painted board and batten. Same plan-accurate 3D model as before, so the roofline, windows, doors and porch match the plan sheets. Black gridded windows, Clary Sage (SW 6178) shutters where they fit, dark shingles, dark bronze fixtures. One plan note: A2.0 (rear elevation) already labels the wall under the rear porch Hardie board and batten, so this matches the plans. The earlier all-brick rear render did not. These are model renders, not photos, so materials look a little flat. Tap any picture to see it full size.</div></header>
+<div class="done" id="done"><div class="tick">✓</div><h2>Your email app should open</h2><p id="done-msg"></p><p class="note">You can close this page.</p></div>
+<form id="f" novalidate>
+<label class="lbl" for="reviewer">Your name (required)</label>
+<input type="text" id="reviewer" name="reviewer" autocomplete="name" placeholder="Your name" maxlength="40" required>
+<p class="note">On any photo, tap ♥ Love it or ✕ No way. Leave it on Neutral if you don't care either way. “Leaning toward” is optional and only tells the designer your gut feel.</p>
+<section class="card" id="cat-porch-wall"><h2>Wall under the back porch</h2>
+<p class="why">Brick stays on every other wall, so this is the one spot to bring in a softer material. It is only visible from the back yard, not from the drive in. Board and batten here is on the plans already, so the color is the real question.</p><p class="pick"><b>Designer suggests:</b> Board and batten, Clary Sage SW 6178. Clary Sage ties the back porch to the shutters on the front and sides and adds a little Provençal color, while Creamy is close to the white gables and barely reads as a change.</p><div class="opt"><div class="gal"><figure><a href="./img/creamy-rear-full.jpg" target="_blank" rel="noopener"><img src="./img/creamy-rear.jpg" alt="Straight-on rear view" loading="lazy"></a><figcaption>Straight-on rear view</figcaption></figure><figure><a href="./img/creamy-rear-right-full.jpg" target="_blank" rel="noopener"><img src="./img/creamy-rear-right.jpg" alt="Rear-right 3/4, showing the porch walls" loading="lazy"></a><figcaption>Rear-right 3/4, showing the porch walls</figcaption></figure></div><div class="ob">
+<p class="ot">Board and batten, Creamy SW 7012</p><p class="price">Costs about the same as brick or a little less: only the porch wall changes (mason to recount)</p><p class="note">A warm white that sits close to the white board-and-batten gables. The porch reads quiet and bright, and the black door and window stand out.</p>
+<div class="react" role="radiogroup" aria-label="Your reaction to Board and batten, Creamy SW 7012"><input type="radio" id="porch-wall--creamy-love" name="v:porch-wall:creamy" value="love"><label class="l" for="porch-wall--creamy-love">♥ Love it</label><input type="radio" id="porch-wall--creamy-neutral" name="v:porch-wall:creamy" value="neutral" checked><label class="z" for="porch-wall--creamy-neutral">Neutral</label><input type="radio" id="porch-wall--creamy-no-way" name="v:porch-wall:creamy" value="no-way"><label class="w" for="porch-wall--creamy-no-way">✕ No way</label></div>
+<textarea class="onote" name="n:porch-wall:creamy" placeholder="Note on this option (optional)"></textarea>
+</div></div><div class="opt is-pick"><div class="gal"><figure><a href="./img/sage-rear-full.jpg" target="_blank" rel="noopener"><img src="./img/sage-rear.jpg" alt="Straight-on rear view" loading="lazy"></a><figcaption>Straight-on rear view</figcaption></figure><figure><a href="./img/sage-rear-right-full.jpg" target="_blank" rel="noopener"><img src="./img/sage-rear-right.jpg" alt="Rear-right 3/4, showing the porch walls" loading="lazy"></a><figcaption>Rear-right 3/4, showing the porch walls</figcaption></figure></div><div class="ob">
+<span class="badge">Designer suggests</span><p class="ot">Board and batten, Clary Sage SW 6178</p><p class="price">Same as Creamy: only the porch wall changes (mason to recount)</p><p class="note">The same soft green-gray as the shutters. It gives the back porch a farmhouse-porch feel and some color against the brick.</p>
+<div class="react" role="radiogroup" aria-label="Your reaction to Board and batten, Clary Sage SW 6178"><input type="radio" id="porch-wall--sage-love" name="v:porch-wall:sage" value="love"><label class="l" for="porch-wall--sage-love">♥ Love it</label><input type="radio" id="porch-wall--sage-neutral" name="v:porch-wall:sage" value="neutral" checked><label class="z" for="porch-wall--sage-neutral">Neutral</label><input type="radio" id="porch-wall--sage-no-way" name="v:porch-wall:sage" value="no-way"><label class="w" for="porch-wall--sage-no-way">✕ No way</label></div>
+<textarea class="onote" name="n:porch-wall:sage" placeholder="Note on this option (optional)"></textarea>
+</div></div><div class="opt"><div class="gal"><figure><a href="./img/brick-rear-full.jpg" target="_blank" rel="noopener"><img src="./img/brick-rear.jpg" alt="Straight-on rear view, all brick" loading="lazy"></a><figcaption>Straight-on rear view, all brick</figcaption></figure></div><div class="ob">
+<p class="ot">All brick, as in the earlier render (for comparison)</p><p class="price">Full brick bid unchanged</p><p class="note">Brick under the porch too. Note that A2.0 calls for Hardie board and batten there, so this one differs from the plans.</p>
+<div class="react" role="radiogroup" aria-label="Your reaction to All brick, as in the earlier render (for comparison)"><input type="radio" id="porch-wall--brick-love" name="v:porch-wall:brick" value="love"><label class="l" for="porch-wall--brick-love">♥ Love it</label><input type="radio" id="porch-wall--brick-neutral" name="v:porch-wall:brick" value="neutral" checked><label class="z" for="porch-wall--brick-neutral">Neutral</label><input type="radio" id="porch-wall--brick-no-way" name="v:porch-wall:brick" value="no-way"><label class="w" for="porch-wall--brick-no-way">✕ No way</label></div>
+<textarea class="onote" name="n:porch-wall:brick" placeholder="Note on this option (optional)"></textarea>
+</div></div><div class="lean"><p class="lt">Leaning toward (optional, not final)</p><div class="chips"><input type="radio" id="lean--porch-wall--creamy" name="p:porch-wall" value="creamy"><label for="lean--porch-wall--creamy">Creamy</label><input type="radio" id="lean--porch-wall--sage" name="p:porch-wall" value="sage"><label for="lean--porch-wall--sage">Clary Sage</label><input type="radio" id="lean--porch-wall--brick" name="p:porch-wall" value="brick"><label for="lean--porch-wall--brick">All brick</label><input type="radio" id="lean--porch-wall--none" name="p:porch-wall" value="" checked><label for="lean--porch-wall--none">No lean yet</label></div></div>
+<label class="lbl" for="c-porch-wall">Something like this but…</label>
+<textarea id="c-porch-wall" name="c:porch-wall" placeholder="e.g. like the second one but in black"></textarea></section><section class="card" id="cat-front-ref"><h2>Front, for reference</h2>
+<p class="why">This is the approved full-brick front, with the center front gable in brick. Nothing changes on the front in either porch option.</p><div class="opt"><div class="gal"><figure><a href="./img/front-left-full.jpg" target="_blank" rel="noopener"><img src="./img/front-left.jpg" alt="Front-left 3/4, the view from the driveway" loading="lazy"></a><figcaption>Front-left 3/4, the view from the driveway</figcaption></figure></div><div class="ob">
+<p class="ot">Full brick front, center gable in brick</p><p class="note">Medium German schmear on every wall and all three front gables. Clary Sage shutters where they fit.</p>
+<div class="react" role="radiogroup" aria-label="Your reaction to Full brick front, center gable in brick"><input type="radio" id="front-ref--front-love" name="v:front-ref:front" value="love"><label class="l" for="front-ref--front-love">♥ Love it</label><input type="radio" id="front-ref--front-neutral" name="v:front-ref:front" value="neutral" checked><label class="z" for="front-ref--front-neutral">Neutral</label><input type="radio" id="front-ref--front-no-way" name="v:front-ref:front" value="no-way"><label class="w" for="front-ref--front-no-way">✕ No way</label></div>
+<textarea class="onote" name="n:front-ref:front" placeholder="Note on this option (optional)"></textarea>
+</div></div>
+<label class="lbl" for="c-front-ref">Something like this but…</label>
+<textarea id="c-front-ref" name="c:front-ref" placeholder="e.g. like the second one but in black"></textarea></section>
+<label class="lbl" for="overall">Overall note</label>
+<textarea id="overall" name="overall" placeholder="Anything about the room as a whole"></textarea>
+<p class="err" id="err"></p>
+<footer>Tap “Send my taste notes” to email your notes. These guide the Interior Designer; nothing here is final. · exterior-rear-porch</footer>
+<div class="submitbar"><div class="in"><span class="count" id="count"></span><button class="submit" id="go" type="submit">Send my taste notes</button></div></div>
+</form></div>
+<script>window.__PACKET__={"room": "exterior-rear-porch", "categories": [{"id": "porch-wall", "name": "Wall under the back porch", "options": [{"id": "creamy", "title": "Board and batten, Creamy SW 7012"}, {"id": "sage", "title": "Board and batten, Clary Sage SW 6178"}, {"id": "brick", "title": "All brick, as in the earlier render (for comparison)"}]}, {"id": "front-ref", "name": "Front, for reference", "options": [{"id": "front", "title": "Full brick front, center gable in brick"}]}]};window.__SUBMIT__="./submit";window.__MAILTO__="kyleparmley@mail.grokbot.com";window.__BTN__="Send my taste notes";</script>
+<script>
+(function(){
+  const P = window.__PACKET__, SUBMIT = window.__SUBMIT__, MAILTO = window.__MAILTO__, BTN = window.__BTN__, KEY = 'dr2:' + P.room;
+  const f = document.getElementById('f');
+  const LBL = {love:'Love it', 'no-way':'No way', neutral:'Neutral'};
+  function collect(){
+    const reactions = [], notes = [], leaning = {}, cat = {};
+    P.categories.forEach(c => {
+      c.options.forEach(o => {
+        const v = f.querySelector(`input[name="v:${c.id}:${o.id}"]:checked`);
+        const r = v ? v.value : 'neutral';
+        const n = f.querySelector(`[name="n:${c.id}:${o.id}"]`).value.trim();
+        if (r !== 'neutral' || n) reactions.push({category_id:c.id, option_id:o.id, title:o.title, reaction:r, note:n});
+      });
+      const l = f.querySelector(`input[name="p:${c.id}"]:checked`); if (l && l.value) leaning[c.id] = l.value;
+      const cn = f.querySelector(`[name="c:${c.id}"]`).value.trim(); if (cn) cat[c.id] = cn;
+    });
+    return {room:P.room, kind:'taste-notes', final:false, reviewer:f.reviewer.value.trim(), reactions, leaning_toward:leaning, category_notes:cat, overall_note:f.overall.value.trim()};
+  }
+  function save(){ try{ const d = {}; new FormData(f).forEach((v,k)=>{ d[k]=v; }); localStorage.setItem(KEY, JSON.stringify(d)); }catch(e){} count(); }
+  function restore(){ try{ const d = JSON.parse(localStorage.getItem(KEY)||'{}'); Object.entries(d).forEach(([k,v])=>{ const els=f.querySelectorAll(`[name="${CSS.escape(k)}"]`); els.forEach(el=>{ if(el.type==='radio') el.checked = (el.value===v); else el.value=v; }); }); }catch(e){} }
+  function count(){ const b = collect(); const lv = b.reactions.filter(x=>x.reaction==='love').length, nw = b.reactions.filter(x=>x.reaction==='no-way').length; document.getElementById('count').textContent = `♥ ${lv} · ✕ ${nw}`; }
+  f.addEventListener('input', save); f.addEventListener('change', save);
+  restore(); count();
+  function text(body){
+    const lines=[`Reviewer: ${body.reviewer}`, 'Taste notes for the Interior Designer (direction only, not final decisions)', ''];
+    P.categories.forEach(c=>{ const a=body.reactions.filter(x=>x.category_id===c.id); const l=body.leaning_toward[c.id];
+      if(!a.length && !l && !body.category_notes[c.id]) return;
+      lines.push(`== ${c.name} ==`);
+      a.forEach(x=>lines.push(`- ${LBL[x.reaction]}: ${x.title}${x.note?' — '+x.note:''}`));
+      if(l){ const o=c.options.find(o=>o.id===l); lines.push(`  Leaning toward: ${o?o.title:l}`); }
+      if(body.category_notes[c.id]) lines.push(`  Note: ${body.category_notes[c.id]}`); lines.push(''); });
+    if(body.overall_note){lines.push('Overall: '+body.overall_note,'');}
+    lines.push('--- JSON (please leave as-is) ---', JSON.stringify(body));
+    return lines.join('\n');
+  }
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const err = document.getElementById('err'); err.style.display='none';
+    const body = collect();
+    if (!body.reviewer){ err.textContent='Please add your name at the top first.'; err.style.display='block'; f.reviewer.focus(); f.reviewer.scrollIntoView({block:'center'}); return; }
+    if (!body.reactions.length && !Object.keys(body.leaning_toward).length && !Object.keys(body.category_notes).length && !body.overall_note){ err.textContent='React to at least one photo or leave a note.'; err.style.display='block'; return; }
+    if (MAILTO) {
+      const href='mailto:'+MAILTO+'?subject='+encodeURIComponent(`Taste notes: ${P.room} — ${body.reviewer}`)+'&body='+encodeURIComponent(text(body));
+      window.__LAST_MAILTO__=href; window.location.href=href;
+      document.getElementById('done-msg').textContent=`Thanks, ${body.reviewer}. Press Send in the email that opened. Your notes stay on this page until then.`;
+      document.getElementById('done').style.display='block'; window.scrollTo({top:0,behavior:'smooth'});
+      return;
+    }
+    const btn = document.getElementById('go'); btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const r = await fetch(SUBMIT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+      const j = await r.json().catch(()=>({}));
+      if (!r.ok || !j.ok) throw new Error(j.error || ('HTTP '+r.status));
+      try{ localStorage.removeItem(KEY); }catch(e){}
+      f.style.display='none'; document.querySelector('.submitbar').style.display='none';
+      const d = document.getElementById('done'); d.style.display='block';
+      document.getElementById('done-msg').textContent = `Thanks, ${body.reviewer}. ${body.reactions.length} reactions saved at ${new Date(j.submitted_at).toLocaleString()}.`;
+      window.scrollTo({top:0, behavior:'smooth'});
+    } catch(ex){ err.textContent = 'Could not send: ' + ex.message + '. Your notes are still here, so try again.'; err.style.display='block'; btn.disabled=false; btn.textContent=BTN; }
+  });
+})();
+</script></body></html>
